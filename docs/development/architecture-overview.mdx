@@ -30,7 +30,7 @@ The loader development server is configured by `bridge/loader-features/vite.conf
 
 ## Privileged Modules And Window Actors
 
-Window Actors are registered from `browser-features/modules/modules/BrowserGlue.sys.mts:599`. The current inventory lists 26 actors:
+Window Actors are registered from `browser-features/modules/modules/BrowserGlue.sys.mts:620`. The current inventory lists 27 actors:
 
 - `NRAboutPreferences`
 - `NRAppConstants`
@@ -55,6 +55,7 @@ Window Actors are registered from `browser-features/modules/modules/BrowserGlue.
 - `NRStartPage`
 - `NRSyncManager`
 - `NRTabManager`
+- `NRWebPanelClipboard`
 - `NRWebScraper`
 - `NRWelcomePage`
 - `NRWorkspaces`
@@ -109,7 +110,7 @@ Static chrome features are discovered from `browser-features/chrome/static/mod.t
 
 ## Settings Pages
 
-The settings app is represented by `browser-features/pages-settings/src/App.tsx` and currently exposes 18 collected routes. Use the generated settings catalog for route-to-component ownership.
+The settings app is represented by `browser-features/pages-settings/src/App.tsx` and currently exposes 19 collected routes. Use the generated settings catalog for route-to-component ownership.
 
 ## Floorp OS API
 
