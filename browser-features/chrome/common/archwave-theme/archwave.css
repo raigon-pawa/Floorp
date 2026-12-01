@@ -146,6 +146,8 @@ panel {
 #sidebar-box,
 #sidebar-main {
   background-color: var(--aw-black) !important;
+  /* The panel sidebar paints the Firefox theme's artwork (--lwt-additional-images). */
+  background-image: none !important;
   color: var(--aw-text) !important;
   border-color: var(--aw-line) !important;
 }
