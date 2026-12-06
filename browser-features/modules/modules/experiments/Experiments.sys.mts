@@ -34,6 +34,10 @@ const FORCE_ENROLLED_EXPERIMENTS_PREF = "floorp.experiments.forceEnrolled";
 const DEFAULT_EXPERIMENTS_URL =
   "https://updates.floorp.app/experiments/experiments.json";
 
+function nonLocalConnectionsDisabled(): boolean {
+  return Services.env.get("MOZ_DISABLE_NONLOCAL_CONNECTIONS") === "1";
+}
+
 const { setTimeout, clearTimeout } = ChromeUtils.importESModule(
   "resource://gre/modules/Timer.sys.mjs",
 );
@@ -555,6 +559,13 @@ export class ExperimentsClient {
     ) {
       this.experiments = [];
       this.assignments = {};
+      return this;
+    }
+
+    if (
+      this.experimentsUrl === DEFAULT_EXPERIMENTS_URL &&
+      nonLocalConnectionsDisabled()
+    ) {
       return this;
     }
 
