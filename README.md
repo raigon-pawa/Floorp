@@ -224,8 +224,8 @@ Firefox's stock values, so the design tests check Floorp's standard appearance.
 
 For a full Gecko build, follow the upstream
 [building guide](https://docs.floorp.app/docs/building/), or use the local build
-script below. Architecture notes for contributors are in
-[`CLAUDE.md`](CLAUDE.md) and [`docs/development`](docs/development).
+script below. For architecture, tests, and feature-specific guides, see the
+[repository documentation](docs/README.md) and [`AGENTS.md`](AGENTS.md).
 
 <details>
 <summary><strong>Local build script (<code>tools/build.sh</code>)</strong></summary>
