@@ -319,6 +319,16 @@ contributors. The Floorp name is a registered trademark of its developer, and
 the Floorp logo is protected by copyright. If you find Floorp useful, consider
 [sponsoring the upstream project](https://github.com/sponsors/Ryosuke-Asano).
 
+### Infrastructure Sponsors
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/ishosting-light.svg">
+  <img src="docs/assets/sponsors/ishosting-dark.svg" alt="is*hosting" width="200" height="41">
+</picture>
+
+[is\*hosting](https://ishosting.com/en) supports Floorp’s development, builds,
+and testing through its Hosting for Good program.
+
 Floorp, and therefore this fork, uses the following open-source projects:
 
 | Project                                                                | License                                                                    | Author                                                       |
